@@ -1,0 +1,10 @@
+{
+  "name": "easyeda-control",
+  "version": "0.2.0",
+  "description": "Control the installed EasyEDA desktop app through CDP: screenshots for vision, DOM-aware clicks/typing/dragging, and EasyEDA's built-in extension API for reading and applying schematic/PCB JSON.",
+  "author": {
+    "name": "FaijulMesbha"
+  },
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

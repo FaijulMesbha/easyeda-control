@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "easyeda-control": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/easyeda_mcp.mjs"
+      ],
+      "env": {}
+    }
+  }
+}
